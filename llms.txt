@@ -462,6 +462,7 @@ Your app asks once. The router finds a provider that is working.
 ## Open source and writing
 
 - pennyllm, a gateway that switches between AI providers when one fails: https://github.com/uzair004/pennyllm-router
+- Crowdtone, a side project that reads the comments under a YouTube video and sorts them by emotion with AI, to show how people really reacted: https://github.com/uzair004/youtube-comment-analyser
 - Candidate Finder, semantic resume search: https://github.com/uzair004/candidate-finder-ai
 - Missing Person Finder, face matching: https://github.com/uzair004/missing-person-finder
 - Aurora migration strategies, compared: https://dev.to/uzair004/migrate-aurora-v1-strategies-explained-3e7d
